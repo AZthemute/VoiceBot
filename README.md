@@ -12,14 +12,14 @@ This currently does **not** work for personalised voice lines, the birthday voic
     **2.2** Your final folder structure before starting should be like:
     ```
     data/
-    |- raw
-    | |- voice
-    | | |- filled with .ab files...
-    | |- repeat with voice_en, voice_kr, and voice_cn
+    |- raw/
+    | |- voice/
+    | | |- # filled with .ab files...
+    | |- # repeat with voice_en/, voice_kr/, and voice_cn/
     main.py
     ...etc
     ```
-    The program will create an `extracted` folder automatically.
+    The program will create the `data/extracted` folder automatically.
 3. Create a bot password on the wiki.
 4. Set up [pywikibot](https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:Pywikibot/Installation#Configure_Pywikibot) in the same folder as `main.py`. Example config files and the family for the wiki are provided, so you should only need to change the login, but make sure the family name is `arknights`.
 5. Run the script with the operators whose voice lines you want to add to the wiki as the argument(s).
