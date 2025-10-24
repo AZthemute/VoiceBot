@@ -1,0 +1,11 @@
+data
+AKstudio
+.idea
+apicache
+__pycache__
+families/__pycache__
+logs
+*.lwp
+secretsfile
+throttle.ctrl
+user-config.py
